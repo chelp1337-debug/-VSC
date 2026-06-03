@@ -1,0 +1,4 @@
+console.log("Hello, World!");
+console.log("Node.js работает!");
+node app.js
+
